@@ -1,0 +1,389 @@
+<!doctype html>
+<html lang="en">
+  F
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CV | Biruktawit Terefe</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css"
+      rel="stylesheet"
+    />
+
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        font-family: "Poppins", sans-serif;
+      }
+
+      html {
+        font-size: 62.5%;
+      }
+
+      :root {
+        --bg: #080808;
+        --bg-alt: #000a02;
+        --main: #00ff51;
+        --text: #ffffff;
+      }
+
+      body {
+        background: var(--bg);
+        color: var(--text);
+        padding: 3rem 1.5rem;
+      }
+
+      /* top buttons */
+      .top-bar {
+        max-width: 90rem;
+        margin: 0 auto 3rem;
+        display: flex;
+        justify-content: space-between;
+        gap: 1rem;
+      }
+
+      .btn {
+        display: inline-block;
+        padding: 1rem 2.6rem;
+        background: var(--main);
+        color: var(--bg);
+        border: 0.2rem solid var(--main);
+        border-radius: 4rem;
+        font-size: 1.4rem;
+        font-weight: 600;
+        text-decoration: none;
+        cursor: pointer;
+        box-shadow: 0 0 1.5rem var(--main);
+        transition: 0.4s;
+      }
+
+      .btn-outline {
+        background: transparent;
+        color: var(--main);
+        box-shadow: none;
+      }
+
+      .btn-outline:hover {
+        background: var(--main);
+        color: var(--bg);
+        box-shadow: 0 0 1.5rem var(--main);
+      }
+
+      /* CV sheet */
+      .cv {
+        max-width: 90rem;
+        margin: 0 auto;
+        background: var(--bg-alt);
+        border: 0.2rem solid var(--main);
+        border-radius: 2rem;
+        box-shadow: 0 0 3rem rgba(0, 255, 81, 0.35);
+        padding: 4rem;
+      }
+
+      .cv-header {
+        text-align: center;
+        margin-bottom: 3rem;
+      }
+
+      .cv-header h1 {
+        font-size: 5rem;
+        font-weight: 700;
+      }
+
+      .cv-header h1 span,
+      .cv-header h3 span {
+        color: var(--main);
+      }
+
+      .cv-header h3 {
+        font-size: 2.2rem;
+        font-weight: 600;
+        margin: 0.5rem 0 1.5rem;
+      }
+
+      .contact-info {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 1rem 2.5rem;
+        font-size: 1.4rem;
+        font-weight: 500;
+      }
+
+      .contact-info i {
+        color: var(--main);
+        margin-right: 0.5rem;
+        font-size: 1.8rem;
+        vertical-align: middle;
+      }
+
+      .cv-section {
+        margin-top: 3rem;
+      }
+
+      .cv-section h2 {
+        font-size: 2.4rem;
+        font-weight: 700;
+        color: var(--main);
+        border-bottom: 0.2rem solid var(--main);
+        padding-bottom: 0.6rem;
+        margin-bottom: 1.5rem;
+      }
+
+      .cv-section p,
+      .cv-section li {
+        font-size: 1.4rem;
+        line-height: 1.7;
+        font-weight: 500;
+      }
+
+      .item {
+        margin-bottom: 1.8rem;
+      }
+
+      .item h3 {
+        font-size: 1.7rem;
+        font-weight: 600;
+      }
+
+      .item .date {
+        font-size: 1.2rem;
+        color: var(--main);
+        font-weight: 600;
+        margin: 0.2rem 0 0.6rem;
+      }
+
+      .item ul {
+        padding-left: 2rem;
+      }
+
+      .skills {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 1rem;
+      }
+
+      .skills span {
+        padding: 0.6rem 1.6rem;
+        border: 0.2rem solid var(--main);
+        border-radius: 4rem;
+        font-size: 1.3rem;
+        font-weight: 600;
+      }
+      .project-links {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 1rem;
+        margin-top: 0.8rem;
+      }
+
+      .project-links a {
+        display: inline-flex;
+        align-items: center;
+        gap: 0.5rem;
+        padding: 0.5rem 1.4rem;
+        border: 0.2rem solid var(--main);
+        border-radius: 4rem;
+        color: var(--main);
+        font-size: 1.2rem;
+        font-weight: 600;
+        text-decoration: none;
+        transition: 0.3s;
+      }
+
+      .project-links a:hover {
+        background: var(--main);
+        color: var(--bg);
+      }
+
+      @media (max-width: 600px) {
+        .cv {
+          padding: 2.5rem 1.8rem;
+        }
+
+        .cv-header h1 {
+          font-size: 3.6rem;
+        }
+
+        .top-bar {
+          flex-direction: column;
+        }
+
+        .btn {
+          text-align: center;
+        }
+      }
+
+      /* printing / save as PDF */
+      @media print {
+        .top-bar {
+          display: none;
+        }
+
+        body {
+          background: #fff;
+          padding: 0;
+        }
+
+        .cv {
+          box-shadow: none;
+          max-width: 100%;
+        }
+      }
+    </style>
+  </head>
+
+  <body>
+    <div class="top-bar">
+      <a href="index.html" class="btn btn-outline"
+        ><i class="bx bx-arrow-back"></i> Back</a
+      >
+      <button class="btn" onclick="window.print()">
+        <i class="bx bx-download"></i> Download CV
+      </button>
+    </div>
+
+    <main class="cv">
+      <!-- HEADER -->
+      <div class="cv-header">
+        <h1>Bruktawit <span>Terefe</span></h1>
+        <h3>Web <span>Developer</span></h3>
+        <div class="contact-info">
+          <div><i class="bx bx-envelope"></i>biruktawitmekdes@gmail.com</div>
+          <div><i class="bx bx-phone"></i>+251 903 01 13 57</div>
+          <div><i class="bx bx-map"></i>Addis Ababa, Ethiopia</div>
+          <div><i class="bx bxl-github"></i>github.com/biruktawitmekdes</div>
+          <div>
+            <i class="bx bxl-linkedin"></i>linkedin.com/in/biruktawitmekdes
+          </div>
+        </div>
+      </div>
+
+      <!-- SUMMARY -->
+      <section class="cv-section">
+        <h2>Profile</h2>
+        <p>
+          Full-stack web developer who builds complete websites and web
+          applications from start to finish. I design responsive, user-friendly
+          interfaces with HTML, CSS and JavaScript, and I build the secure
+          servers, databases and APIs behind them. I enjoy solving real problems
+          with clean code and I keep learning new technologies to deliver
+          reliable, high-quality work.
+        </p>
+      </section>
+
+      <!-- SKILLS -->
+      <section class="cv-section">
+        <h2>Skills</h2>
+        <div class="skills">
+          <span>HTML5</span>
+          <span>CSS3</span>
+          <span>JavaScript</span>
+          <span>Java</span>
+          <span>C++</span>
+          <span>Python</span>
+          <span>Responsive Design</span>
+          <span>Git &amp; GitHub</span>
+          <span>Website Designing</span>
+          <span>Problem Solving</span>
+          <span>Teamwork</span>
+        </div>
+      </section>
+
+      <!-- PROJECTS -->
+      <section class="cv-section">
+        <h2>Projects</h2>
+
+        <div class="item">
+          <h3>Hotel Management System</h3>
+          <div class="date">Java</div>
+          <ul>
+            <li>
+              Developed a hotel management system in Java to manage room
+              bookings, guests and billing.
+            </li>
+            <li>
+              Applied object-oriented programming to keep the code organized and
+              easy to maintain.
+            </li>
+          </ul>
+          <div class="project-links">
+            <a
+              href="https://github.com/biruktawitmekdes/Simple_Hotel_Management"
+              target="_blank"
+              ><i class="bx bxl-github"></i> Source Code</a
+            >
+          </div>
+        </div>
+
+        <div class="item">
+          <h3>Visit Ethiopian cities: Tourism Website</h3>
+          <div class="date">Technologies used (example: HTML, CSS)</div>
+          <ul>
+            <li>
+              Built a website that introduces Ethiopian cities and attractions
+              to tourists.
+            </li>
+            <li>
+              Designed a clear, responsive layout so visitors can explore
+              destinations on any device.
+            </li>
+          </ul>
+          <div class="project-links">
+            <a
+              href="https://github.com/biruktawitmekdes/visit_Ethiopian_cities"
+              target="_blank"
+              ><i class="bx bxl-github"></i> Source Code</a
+            >
+            <a
+              href="https://biruktawitmekdes.github.io/visit_Ethiopian_cities"
+              target="_blank"
+              ><i class="bx bx-link-external"></i> Live Demo</a
+            >
+          </div>
+        </div>
+
+        <div class="item">
+          <h3>Personal Portfolio Website</h3>
+          <div class="date">HTML, CSS, JavaScript, EmailJS</div>
+          <ul>
+            <li>
+              Neon-themed responsive portfolio with a working contact form that
+              sends messages to my email.
+            </li>
+          </ul>
+          <div class="project-links">
+            <a href="index.html"
+              ><i class="bx bx-link-external"></i> View Portfolio</a
+            >
+          </div>
+        </div>
+      </section>
+
+      <!-- EDUCATION -->
+      <section class="cv-section">
+        <h2>Education</h2>
+
+        <div class="item">
+          <h3>
+            Bachelor's Degree in Software Engineering &ndash; Arbaminch
+            University
+          </h3>
+          <div class="date">2024 &ndash; 2028</div>
+        </div>
+      </section>
+
+      <!-- LANGUAGES -->
+      <section class="cv-section">
+        <h2>Languages</h2>
+        <p>English &ndash; Well &nbsp;|&nbsp; Amharic &ndash; Native</p>
+      </section>
+    </main>
+  </body>
+</html>
